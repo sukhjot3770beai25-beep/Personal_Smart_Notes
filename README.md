@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Smart Notes – Personal Knowledge Base
 
 A note-taking web app: create, edit, delete and organize notes with **folders**, **tags** and **keywords**.
@@ -161,3 +162,7 @@ and the searched word itself → show the **top 5**. Click one to search it.
 - **Why `updated_at = updated_at` in pin?** Pinning is not editing, so it shouldn't change "Recently Updated".
 - **Why `Html.esc()`?** If a note contains `<script>`, it shows as text, not run (stops XSS).
 - **What is DAO?** Data Access Object – class whose only job is talking to the database.
+=======
+# Personal_Smart_Notes
+Personal_Smart_Notes
+>>>>>>> 79d6e2ea0cc6cc37541a73b1b8ce99339e27c326
